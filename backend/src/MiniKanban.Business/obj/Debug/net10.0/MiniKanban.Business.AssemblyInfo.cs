@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniKanban.Business")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+00558e5b7f3a5a928bfea5882a326fa09e056315")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4abf7b4b71127f15fa75f887c40d465f00298978")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniKanban.Business")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniKanban.Business")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
