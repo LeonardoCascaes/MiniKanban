@@ -1,0 +1,102 @@
+####################################
+# .NET / C# / Visual Studio
+####################################
+
+## Build / binários
+bin/
+obj/
+out/
+[Bb]uild/
+[Bb]uild[Ll]og.*
+*.exe
+*.dll
+*.pdb
+*.app
+*.appx
+*.msi
+*.vspscc
+*.user
+*.suo
+
+## Visual Studio Config
+.vscode/
+.vscode-insiders/
+.vs/
+*.code-workspace
+
+## Outros arquivos do VS
+*.dbmdl
+*.bak
+*.log
+*.ncb
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.cache
+*.tlog
+*.ide
+
+## Arquivos de publish
+*.publishsettings
+*.publish.xml
+
+## Testes
+TestResults/
+*.TestResults
+
+## DotCover
+.idea/
+*.dotCover
+
+## Outros
+*.swp
+*.sln.docstates
+
+####################################
+# Angular / Node.js / Frontend
+####################################
+
+# Node modules e builds
+node_modules/
+dist/
+build/
+.tmp/
+.angular/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Editor settings
+*.sublime*
+*.vscode/*
+*.DS_Store
+Thumbs.db
+
+# Cache
+.npm/
+.eslintcache
+.cache/
+.next/
+.husky/_/
+*.log
+
+####################################
+# Sistema Operacional
+####################################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
