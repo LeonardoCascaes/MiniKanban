@@ -14,7 +14,7 @@ namespace MiniKanban.Business.Models.Validations
                 .MaximumLength(300).WithMessage("O campo {PropertyName} pode ter no máximo {MaxLength} caracteres");
 
             RuleFor(c => c.ListaId)
-                .GreaterThan(0).WithMessage("O cartão precisa estar associado a uma lista válida");
+                .NotEmpty().WithMessage("O cartão precisa estar associado a uma lista válida");
         }
     }
 }

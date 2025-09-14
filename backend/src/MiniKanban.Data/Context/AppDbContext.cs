@@ -27,5 +27,19 @@ namespace MiniKanban.Data.Context
 
             base.OnModelCreating(modelBuilder);
         }
+
+        public override Task<int> SaveChangesAsync(CancellationToken cancellationToken = default)
+        {
+            foreach(var entry in ChangeTracker.Entries().Where(entry => entry.Entity.GetType().GetProperty("DataInclusao") != null))
+            {
+                if(entry.State == EntityState.Added)
+                    entry.Property("DataInclusao").CurrentValue = DateTime.Now;
+
+                if (entry.State == EntityState.Modified)
+                    entry.Property("DataInclusao").IsModified = false;                    
+            }
+
+            return base.SaveChangesAsync(cancellationToken);
+        }
     }
 }

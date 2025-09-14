@@ -14,10 +14,6 @@ namespace MiniKanban.Data.Mappings
             builder.Property(q => q.Nome)
                 .IsRequired()
                 .HasColumnType("varchar(20)");
-
-            builder.HasMany(q => q.Listas)
-                .WithOne(l => l.Quadro)
-                .HasForeignKey(l => l.QuadroId);
         }
     }
 }

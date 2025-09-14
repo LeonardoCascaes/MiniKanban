@@ -17,11 +17,7 @@ namespace MiniKanban.Data.Mappings
 
             builder.HasOne(l => l.Quadro)
                 .WithMany(q => q.Listas)
-                .HasForeignKey(l => l.Quadro.Id);
-
-            builder.HasMany(l => l.Cartoes)
-                .WithOne(c => c.Lista)
-                .HasForeignKey(c => c.ListaId);
+                .HasForeignKey(l => l.QuadroId);
         }
     }
 }

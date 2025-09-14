@@ -11,7 +11,7 @@ namespace MiniKanban.Business.Models.Validations
                 .Length(2, 20).WithMessage("O campo {PropertyName} precisa ter entre {MinLength} e {MaxLength} caracteres");
 
             RuleFor(c => c.QuadroId)
-               .GreaterThan(0).WithMessage("A lista precisa estar associado a um quadro válido");
+               .NotEmpty().WithMessage("A lista precisa estar associado a um quadro válido");
         }
     }
 }

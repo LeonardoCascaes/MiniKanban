@@ -17,7 +17,7 @@ namespace MiniKanban.Business.Services
 
         public async Task Adicionar(Lista lista)
         {
-            if (!(ExecutarValidacao(new ListaValidation(), lista) || !ExecutarValidacao(new QuadroValidation(), lista.Quadro)))
+            if (!ExecutarValidacao(new ListaValidation(), lista))
                 return;
 
             if (_listaRepository.Buscar(x => x.Nome == lista.Nome).Result.Any())
@@ -31,7 +31,7 @@ namespace MiniKanban.Business.Services
 
         public async Task Atualizar(Lista lista)
         {
-            if (!(ExecutarValidacao(new ListaValidation(), lista) || !ExecutarValidacao(new QuadroValidation(), lista.Quadro)))
+            if (!ExecutarValidacao(new ListaValidation(), lista))
                 return;
 
             await _listaRepository.Atualizar(lista);

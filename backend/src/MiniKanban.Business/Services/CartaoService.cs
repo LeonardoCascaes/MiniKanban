@@ -17,7 +17,7 @@ namespace MiniKanban.Business.Services
 
         public async Task Adicionar(Cartao cartao)
         {
-            if (!ExecutarValidacao(new CartaoValidation(), cartao) || !ExecutarValidacao(new ListaValidation(), cartao.Lista))
+            if (!ExecutarValidacao(new CartaoValidation(), cartao))
                 return;
 
             await _cartaoRepository.Adicionar(cartao);
@@ -25,8 +25,10 @@ namespace MiniKanban.Business.Services
 
         public async Task Atualizar(Cartao cartao)
         {
-            if (!ExecutarValidacao(new CartaoValidation(), cartao) || !ExecutarValidacao(new ListaValidation(), cartao.Lista))
+            if (!ExecutarValidacao(new CartaoValidation(), cartao))
                 return;
+
+            cartao.FoiAlterado();
 
             await _cartaoRepository.Atualizar(cartao);
         }
