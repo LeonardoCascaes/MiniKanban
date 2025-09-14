@@ -6,6 +6,7 @@ namespace MiniKanban.Business.Interfaces.Services
     {
         Task Adicionar(Cartao cartao);
         Task Atualizar(Cartao cartao);
+        Task Inativar(Cartao cartao);
         Task Remover(Guid id);
     }
 }

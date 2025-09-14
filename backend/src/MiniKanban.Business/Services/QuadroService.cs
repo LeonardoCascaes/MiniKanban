@@ -37,6 +37,13 @@ namespace MiniKanban.Business.Services
             await _quadroRepository.Atualizar(quadro);
         }
 
+        public async Task Inativar(Quadro quadro)
+        {
+            quadro.Inativar();
+
+            await Atualizar(quadro);
+        }
+
         public async Task Remover(Guid id)
         {
             var quadro = await _quadroRepository.ObterQuadroComListas(id);

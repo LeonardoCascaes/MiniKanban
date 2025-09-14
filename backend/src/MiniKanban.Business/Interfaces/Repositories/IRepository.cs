@@ -10,6 +10,7 @@ namespace MiniKanban.Business.Interfaces.Repositories
         Task<List<T>> ObterTodos();
         Task Atualizar(T entity);
         Task Remover(Guid id);
+        Task Inativar(T entity);
         Task<IEnumerable<T>> Buscar(Expression<Func<T, bool>> predicate);
         Task<int> SaveChanges();
     }

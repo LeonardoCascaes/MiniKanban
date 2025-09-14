@@ -37,6 +37,13 @@ namespace MiniKanban.Business.Services
             await _listaRepository.Atualizar(lista);
         }
 
+        public async Task Inativar(Lista lista)
+        {
+            lista.Inativar();
+
+            await Atualizar(lista);
+        }
+
         public async Task Remover(Guid id)
         {
             var lista = await _listaRepository.ObterListaComCartoes(id);

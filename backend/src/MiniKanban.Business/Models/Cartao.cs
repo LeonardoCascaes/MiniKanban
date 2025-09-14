@@ -2,17 +2,26 @@
 {
     public class Cartao : Entity
     {
-        public string Titulo { get; set; }
-        public string Descricao { get; set; }
-        public int ListaId { get; set; }
-        public Lista Lista { get; set; }
+        public string Titulo { get; private set; }
+        public string Descricao { get; private set; }
+        public bool Concluido { get; private set; } 
+        public DateTime? DataConclusao { get; private set; }
+        public int ListaId { get; private set; }
+        public Lista Lista { get; private set; }
 
-        public Cartao(string titulo, string descricao, int listaId, Lista lista)
+        public Cartao(Guid id, string titulo, string? descricao, int listaId, Lista lista)
         {
+            Id = id;
             Titulo = titulo;
-            Descricao = descricao;
+            Descricao = descricao ?? string.Empty;
             ListaId = listaId;
             Lista = lista;
+        }
+
+        public void Concluir()
+        {
+            Concluido = true;
+            DataConclusao = DateTime.Now;
         }
     }
 }

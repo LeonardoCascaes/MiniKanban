@@ -2,8 +2,23 @@
 {
     public abstract class Entity
     {
-        public Guid Id { get; private set; }
+        public Guid Id { get; protected set; }
+        public DateTime DataInclusao { get; protected set; } = DateTime.Now;
+        public DateTime? DataAlteracao { get; protected set; }
+        public bool Ativo { get; protected set; } = true;
+        public DateTime? DataInativacao { get; protected set; }
 
         protected Entity() { }
+
+        public void Inativar()
+        {
+            Ativo = false;
+            DataInativacao = DateTime.Now;
+        }
+
+        public void FoiAlterado()
+        {
+            DataAlteracao = DateTime.Now;
+        }
     }
 }
