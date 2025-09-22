@@ -10,6 +10,8 @@
 
         protected Entity() { }
 
+        protected Entity(Guid id) { Id = id; }
+
         public void Inativar()
         {
             Ativo = false;

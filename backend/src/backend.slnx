@@ -1,5 +1,0 @@
-<Solution>
-  <Project Path="MiniKanban.Api/MiniKanban.Api.csproj" Id="32e92952-bc96-4fe8-8725-011b89ae11bf" />
-  <Project Path="MiniKanban.Business/MiniKanban.Business.csproj" Id="b199bbd6-fae3-49a7-bef4-ad450ed6db1d" />
-  <Project Path="MiniKanban.Data/MiniKanban.Data.csproj" Id="2f979c5b-5837-4ada-835b-acf26f1d15f8" />
-</Solution>

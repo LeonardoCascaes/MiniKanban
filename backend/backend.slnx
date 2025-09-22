@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Building Blocks/" />
+  <Folder Name="/src/Building Blocks/Core/">
+    <Project Path="src/building blocks/core/MiniKanban.Core/MiniKanban.Core.csproj" Id="eb73b349-2a55-48b5-8f9e-815b304eec8d" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Identidade/">
+    <Project Path="src/services/identidade/Identidade.API/Identidade.API.csproj" Id="46cdd1c1-9667-4224-b87c-33553b55f818" />
+  </Folder>
+  <Folder Name="/src/Services/Mini Kanban/">
+    <Project Path="src/services/mini kanban/MiniKanban.Api/MiniKanban.Api.csproj" />
+    <Project Path="src/services/mini kanban/MiniKanban.Business/MiniKanban.Business.csproj" />
+    <Project Path="src/services/mini kanban/MiniKanban.Data/MiniKanban.Data.csproj" />
+  </Folder>
+</Solution>

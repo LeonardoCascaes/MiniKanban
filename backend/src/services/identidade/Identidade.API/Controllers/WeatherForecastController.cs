@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace MiniKanban.Api.Controllers
+namespace Identidade.API.Controllers
 {
     [ApiController]
     [Route("[controller]")]
